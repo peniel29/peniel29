@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Nazrawit Habtewold 👋
 
-<!--
-**peniel29/peniel29** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering graduate passionate about building
+scalable, secure, and user-focused web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Tech Stack
+
+- React
+- Next.js
+- TypeScript
+- ASP.NET Core
+- C#
+- SQL Server
+- Entity Framework Core
+- REST APIs
+
+### 💼 Featured Projects
+
+#### ASHRMS
+Academic Staff Human Resource Management System built to
+digitize employee management and HR processes.
+
+#### SraGebeya
+Job portal platform designed to connect job seekers and employers.
+
+#### AllINAll
+Restaurant booking and food ordering system.
+
+### 🌐 Connect With Me
+
+- **Portfolio:** https://portfolio-website-nazrawit-portfolio.vercel.app/
+- **LinkedIn:** https://www.linkedin.com/in/nazrawit-ashenafi-peniel/
+- **Email:** monawittt@gmail.com
